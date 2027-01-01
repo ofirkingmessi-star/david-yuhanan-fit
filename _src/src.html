@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>דוד יוחנן · ליווי אישי לנערים</title>
+<meta name="description" content="לגדול במסה ולצבור ביטחון בגוף שלך. תוכנית אימונים, מסגרת תזונתית ומעקב יומי ושבועי."><meta property="og:type" content="website"><meta property="og:title" content="דוד יוחנן · ליווי אישי לנערים"><meta property="og:description" content="לגדול במסה ולצבור ביטחון בגוף שלך. תוכנית אימונים, מסגרת תזונתית ומעקב יומי ושבועי."><meta property="og:url" content="https://ofirkingmessi-star.github.io/david-yuhanan-fit/"><meta property="og:image" content="https://ofirkingmessi-star.github.io/david-yuhanan-fit/og.jpg">
+<style>
+@font-face{font-family:Heebo;font-weight:400;src:url({{F:heebo-hebrew-400}})}
+@font-face{font-family:Heebo;font-weight:700;src:url({{F:heebo-hebrew-700}})}
+@font-face{font-family:Karantina;font-weight:700;src:url({{F:karantina-hebrew-700}})}
+/* שחור וזהב: g = זהב. לשינוי הגוון משנים רק כאן */
+:root{--bg:#0b0b0c;--g:#e2ba45;--t:#15110a;--h1:clamp(80px,26.2vw,150px)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:#fff;font:400 18px/1.6 Heebo,sans-serif}
+.hero{position:relative;height:100vh;height:100svh;min-height:600px;overflow:hidden;display:grid;place-items:center;text-align:center;isolation:isolate}
+.bg{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover}
+/* הסרטון נשאר ברור: כהה רק מאחורי הכיתוב, ומעט למעלה ולמטה */
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,11,12,.84) 0,rgba(11,11,12,.82) 92px,rgba(11,11,12,0) 172px)}
+.tx{position:relative}.tx::before{content:"";position:absolute;z-index:-1;inset:-64px -50vw;background:radial-gradient(60% 50% at 50% 45%,rgba(226,186,69,.07),rgba(226,186,69,0)),linear-gradient(180deg,rgba(11,11,12,0) 0,rgba(11,11,12,.68) 60px,rgba(11,11,12,.68) 66%,rgba(11,11,12,.42) 78%,rgba(11,11,12,0) 100%)}
+/* התמונה, השם והמספרים */
+.who{position:absolute;top:20px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:16px;text-align:right;text-shadow:0 1px 10px rgba(0,0,0,.7)}
+.who img{width:84px;height:84px;border-radius:50%;border:2px solid var(--g);padding:3px;background:var(--bg)}
+.name{font:700 22px/1.2 Heebo,sans-serif}.kg{font-size:16px;line-height:1.4}.kg b{color:var(--g)}
+.tx{padding:0 20px;margin-top:12vh;max-width:640px;text-shadow:0 1px 14px rgba(0,0,0,.55)}
+h1{font:700 var(--h1)/.84 Karantina,Heebo,sans-serif}
+h1 b{font-weight:700;color:var(--g)}
+h1 span{display:block;white-space:nowrap}
+h1 small{display:block;margin-top:12px;font-size:.5em;line-height:1;white-space:nowrap}
+.lead{margin:16px auto 24px;max-width:20em;font-size:17px;line-height:1.5}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:0 40px;border-radius:4px;background:var(--g);color:var(--t);font-weight:700;text-decoration:none;text-shadow:none}
+.btn:active{transform:translateY(1px)}.btn:focus-visible,.pz:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.pz{position:absolute;left:16px;bottom:16px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(11,11,12,.6);color:#fff;display:grid;place-items:center;cursor:pointer}
+.pz svg{width:16px;height:16px;fill:currentColor}.pz .pl,.pz.off .pa{display:none}.pz.off .pl{display:block}
+@media(max-height:720px) and (max-width:899px){:root{--h1:84px}.tx{margin-top:14vh}.who{top:14px}.who img{width:68px;height:68px}}
+/* מחשב: סרטון עומד בגובה מלא בצד אחד, הכיתוב בצד השני */
+@media(min-width:900px){
+ .hero{grid-template-columns:1fr 1fr}
+ .bg{right:auto;width:50%}
+ .hero::before{background:linear-gradient(90deg,rgba(11,11,12,0) 36%,var(--bg) 50%)}
+ .tx::before{display:none}.tx{grid-column:1;margin:0;padding:0 40px}:root{--h1:clamp(100px,12.6vw,210px)}.lead{font-size:20px;margin-bottom:40px}.who{left:50%;top:48px}.who img{width:112px;height:112px}.name{font-size:28px}.kg{font-size:18px}.tx{margin-top:96px}
+ .hero::after{content:"";position:absolute;z-index:-1;inset:0 0 0 50%;background:radial-gradient(58% 56% at 50% 56%,rgba(226,186,69,.3),rgba(226,186,69,0))}
+}
+footer{padding:24px;text-align:center;font-size:14px;color:#b9b9bd}main:focus{outline:0}
+.skip{position:absolute;z-index:5;top:-80px;right:16px;padding:12px 20px;background:#fff;color:#0b0b0c}.skip:focus{top:16px;outline:3px solid #0b0b0c;outline-offset:3px}
+</style></head><body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+<main id="main" tabindex="-1">
+<section class="hero">
+ {{BG}}
+<div class="who"><img src="{{FACE}}" width="84" height="84" alt="דוד יוחנן בחדר כושר, ידיים שלובות"><div><p class="name">דוד יוחנן</p><p class="kg">מ-50 ל-<b>71 ק״ג</b></p></div></div>
+ <div class="tx">
+  <h1><span>לגדול <b>במסה</b></span><small>ולצבור <b>ביטחון</b> בגוף שלך</small></h1>
+  <p class="lead">ליווי אישי לנערים: תוכנית אימונים, מסגרת תזונתית ומעקב יומי ושבועי</p>
+  <a class="btn" href="https://wa.me/972525757818?text=%D7%94%D7%99%D7%99%20%D7%93%D7%95%D7%93%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%9C%D7%99%D7%95%D7%95%D7%99.">לשלוח הודעה לדוד</a>
+ </div>
+ <button class="pz" type="button" data-pause aria-label="עצירת הסרטון"><svg class="pa" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg><svg class="pl" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button>
+</section>
+</main>
+<footer>סקיצה שהכין Next Point. זה לא האתר הרשמי של העסק.</footer>
+<script>
+// כפתור עצירה. מי שביקש במכשיר פחות תנועה רואה תמונה עומדת
+var v=document.querySelector('video'),p=document.querySelector('[data-pause]');
+function st(){p.classList.toggle('off',v.paused);p.setAttribute('aria-label',v.paused?'הפעלת הסרטון':'עצירת הסרטון')}
+v.onplay=v.onpause=st;p.onclick=function(){v.paused?v.play():v.pause()};
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){v.removeAttribute('autoplay');v.pause()}else{var q=v.play();q&&q.catch(st)}st();
+</script>
+</body></html>
