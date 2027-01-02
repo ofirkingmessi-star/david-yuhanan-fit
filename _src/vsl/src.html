@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-v="{{V}}"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>דוד יוחנן · ליווי אישי לנערים</title>
+<meta name="description" content="לגדול במסה ולצבור ביטחון בגוף שלך. דוד מסביר בסרטון איך הליווי עובד.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="דוד יוחנן · ליווי אישי לנערים">
+<meta property="og:description" content="לגדול במסה ולצבור ביטחון בגוף שלך. דוד מסביר בסרטון איך הליווי עובד.">
+<meta property="og:url" content="https://ofirkingmessi-star.github.io/david-yuhanan-fit/{{DIR}}/">
+<meta property="og:image" content="https://ofirkingmessi-star.github.io/david-yuhanan-fit/og.jpg">
+<style>
+@font-face{font-family:Heebo;font-weight:400;src:url({{F:heebo-hebrew-400}})}
+@font-face{font-family:Heebo;font-weight:700;src:url({{F:heebo-hebrew-700}})}
+@font-face{font-family:Karantina;font-weight:700;src:url({{F:karantina-hebrew-700}})}
+/* g = זהב, bg = רקע. לשינוי הגוון משנים רק כאן */
+:root{--bg:#0b0b0c;--g:#e2ba45;--t:#15110a}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:#fff;font:400 17px/1.5 Heebo,sans-serif}
+/* הפתיחה: שם בצד, כיתוב, סרטון, כפתור. ההילה הזהובה יושבת מאחורי הסרטון */
+.hero{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;height:100vh;height:100svh;min-height:600px;padding:12px 20px 16px;overflow:hidden;
+ background:radial-gradient(95% 52% at 50% 56%,rgba(226,186,69,.42),rgba(226,186,69,.14) 55%,rgba(226,186,69,0)) var(--bg)}
+.who{align-self:flex-start;display:flex;align-items:center;gap:12px;text-align:right}
+.who img{width:56px;height:56px;border-radius:50%;border:2px solid var(--g);padding:2px;background:var(--bg)}
+.name{font-weight:700;font-size:18px;line-height:1.25}.kg{font-size:15px;line-height:1.35}.kg b{color:var(--g)}
+h1{font:700 min(23.5vw,11.6svh)/.84 Karantina,Heebo,sans-serif;margin-top:14px}
+h1 b{font-weight:700;color:var(--g)}h1 span{display:block;white-space:nowrap}
+h1 span+span{font-size:.54em;line-height:1;margin-top:6px}
+.lead{margin:6px 0 12px;font-size:18px;font-weight:700;line-height:1.3}
+/* הסרטון: בגרסה 1 הוא מקבל את כל הגובה שנשאר, בגרסה 2 הוא לפי רוחב המסך */
+.vid{position:relative;flex:1 1 0;min-height:0;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:#000;box-shadow:0 0 0 2px var(--g),0 16px 60px rgba(226,186,69,.28)}
+.vid video{display:block;width:100%;height:100%;object-fit:cover}
+.snd{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border:0;border-radius:4px;background:#fff;color:#0b0b0c;font:700 16px/1 Heebo,sans-serif;white-space:nowrap;cursor:pointer}
+.snd svg{width:20px;height:20px;flex:none;fill:currentColor}
+.ic{position:absolute;top:6px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(11,11,12,.72);color:#fff;display:grid;place-items:center;cursor:pointer}
+.ic svg{width:16px;height:16px;fill:currentColor}.pz{left:6px}.fs{right:6px}
+.pz .pl,.pz.off .pa{display:none}.pz.off .pl{display:block}[hidden]{display:none!important}
+.btn{flex:none;display:flex;align-items:center;justify-content:center;min-height:56px;margin-top:14px;padding:0 40px;border-radius:4px;background:var(--g);color:var(--t);font-weight:700;font-size:18px;text-decoration:none}
+button:active,.btn:active{opacity:.85}:is(button,.btn):focus-visible{outline:3px solid #fff;outline-offset:3px}
+[data-v="2"] .hero{height:auto;padding-bottom:32px;background:radial-gradient(110% 46% at 50% 60%,rgba(226,186,69,.42),rgba(226,186,69,.14) 55%,rgba(226,186,69,0)) var(--bg)}
+[data-v="2"] .vid{flex:none;width:min(100%,400px)}
+@media(min-width:900px){
+ .hero{padding:24px 48px 28px;background:radial-gradient(46% 70% at 50% 56%,rgba(226,186,69,.4),rgba(226,186,69,.13) 55%,rgba(226,186,69,0)) var(--bg)}
+ .who img{width:84px;height:84px}.name{font-size:24px}.kg{font-size:18px}
+ [data-v="1"] .who{position:absolute;top:28px;right:48px}
+ [data-v="1"] h1{font-size:min(9.4svh,4.7vw);margin-top:0}[data-v="1"] h1 span{display:inline;font-size:1em}
+ .lead{font-size:20px;margin:8px 0 16px}
+ [data-v="1"] .who img{width:68px;height:68px}[data-v="1"] .name{font-size:20px}[data-v="1"] .kg{font-size:16px}
+ /* גרסה 2 במחשב: הסרטון בגובה מלא בצד אחד, הכיתוב בצד השני */
+ :is([data-v="2"],[data-v="3"]) .hero{height:100vh;height:100svh;display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:auto 1fr auto auto auto 1fr;column-gap:48px;justify-items:center;padding:32px 64px;background:radial-gradient(48% 70% at 66% 52%,rgba(226,186,69,.36),rgba(226,186,69,.12) 55%,rgba(226,186,69,0)) var(--bg)}
+ :is([data-v="2"],[data-v="3"]) .who{grid-area:1/1;justify-self:start}:is([data-v="2"],[data-v="3"]) h1{grid-area:3/1;font-size:min(12vw,25svh);margin:0}
+ :is([data-v="2"],[data-v="3"]) .lead{grid-area:4/1;font-size:24px;margin:20px 0 12px}:is([data-v="2"],[data-v="3"]) .btn{grid-area:5/1;min-height:64px;font-size:20px}
+ :is([data-v="2"],[data-v="3"]) .vid{grid-area:1/2/7/3;width:auto;height:calc(100svh - 64px);align-self:center}
+}
+@media(min-width:900px) and (max-width:1250px){[data-v="1"] .who{position:static}[data-v="1"] h1{margin-top:8px;font-size:min(9.4svh,6.4vw)}}
+footer{padding:20px;text-align:center;font-size:14px;color:#b9b9bd}main:focus{outline:0}
+.skip{position:absolute;z-index:5;top:-80px;right:16px;padding:12px 20px;background:#fff;color:#0b0b0c}.skip:focus{top:16px;outline:3px solid #0b0b0c;outline-offset:3px}
+</style></head><body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+<main id="main" tabindex="-1">
+<section class="hero">
+ <div class="who"><img src="{{FACE}}" width="84" height="84" alt="דוד יוחנן בחדר כושר, ידיים שלובות"><div><p class="name">דוד יוחנן</p><p class="kg">מ-50 ק״ג בגיל 13 ל-<b>71 היום</b></p></div></div>
+ <h1><span>לגדול <b>במסה</b></span> <span>ולצבור <b>ביטחון</b> בגוף שלך</span></h1>
+ <p class="lead">ליווי אישי לנערים</p>
+ <div class="vid">
+  <video autoplay muted playsinline preload="metadata" poster="../vsl/poster.jpg" src="../vsl/vsl.mp4" aria-label="דוד יוחנן מסביר איך הליווי עובד. כמעט שתי דקות, עם כתוביות"></video>
+  <button class="ic pz" type="button" data-pause aria-label="עצירת הסרטון"><svg class="pa" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg><svg class="pl" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button>
+  <button class="ic fs" type="button" aria-label="הסרטון במסך מלא"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 1h5v2H3v3H1zM10 1h5v5h-2V3h-3zM1 10h2v3h3v2H1zM13 10h2v5h-5v-2h3z"/></svg></button>
+  <button class="snd" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9zM16.5 12A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.500-4zM14 3.200v2.100a7 7 0 0 1 0 13.400v2.100a9 9 0 0 0 0-17.600z"/></svg>להפעיל קול</button>
+ </div>
+ <a class="btn" href="{{WA}}">לשלוח הודעה לדוד</a>
+</section>
+</main>
+<footer>סקיצה שהכין Next Point. זה לא האתר הרשמי של העסק.</footer>
+<script>
+// הסרטון רץ לבד בלי קול. "להפעיל קול" מתחיל אותו מההתחלה עם קול, ואז מופיע הנגן הרגיל של הדפדפן
+var $=function(s){return document.querySelector(s)},v=$('video'),p=$('.pz'),f=$('.fs'),n=$('.snd');
+function st(){p.classList.toggle('off',v.paused);p.setAttribute('aria-label',v.paused?'הפעלת הסרטון':'עצירת הסרטון')}
+function play(){var q=v.play();q&&q.catch(st)}
+v.onplay=v.onpause=st;
+p.onclick=function(){v.paused?play():v.pause()};
+function sound(){v.muted=false;v.currentTime=0;v.controls=true;n.hidden=p.hidden=f.hidden=true;play()}
+n.onclick=function(){sound();v.focus()};
+f.onclick=function(){sound();(v.requestFullscreen||v.webkitEnterFullscreen||function(){}).call(v)};
+v.onended=function(){if(v.muted){v.currentTime=0;v.pause()}};
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){v.removeAttribute('autoplay');v.pause()}else play();st();
+</script>
+</body></html>
